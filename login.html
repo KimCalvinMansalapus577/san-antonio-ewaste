@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | San Antonio E-Waste</title>
+    <style>
+        body {
+            background-image: 
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.8) 100%), 
+                url(https://upload.wikimedia.org/wikipedia/commons/6/67/9767Bi%C3%B1an%2C_Laguna_Landmarks_Houses_Roads_04.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center 30%; 
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        .login-card h1 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #4CAF50;
+        }
+
+        .login-card p {
+            font-size: 0.85rem;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.8rem;
+            margin-bottom: 5px;
+            color: #aaa;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #4CAF50;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .login-btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .login-btn:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+        }
+
+        .footer-brand {
+            margin-top: 30px;
+            font-size: 0.7rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 15px;
+            font-size: 0.8rem;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h1>Management Portal</h1>
+        <p>E-Waste Recovery System | San Antonio</p>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Admin ID</label>
+                <input type="text" placeholder="Enter your ID" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="button" class="login-btn" onclick="handleLogin()">Authorize Access</button>
+        </form>
+
+        <a href="index.html" class="back-link">← Return to Public Site</a>
+
+        <div class="footer-brand">
+            NU Laguna | Department of Computer Engineering
+        </div>
+    </div>
+
+    <script>
+        function handleLogin() {
+            // In a real system, you would validate credentials here.
+            // For your prototype, this will simply redirect to the dashboard.
+            window.location.href = "admin.html";
+        }
+    </script>
+
+</body>
+</html>
